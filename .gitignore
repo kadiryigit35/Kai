@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.idea/
+veri/
+kayit/
+*.bin
+*.tmp
+*.pt
+*.gguf
+# derleme ciktilari (Release'e yuklenir)
+yayin/
+*.apk
+*.exe
+Modelfile
+# imza anahtarlari ve gizli dosyalar
+*.jks
+*.keystore
+key.properties
+.env
+
+# GitHub'a gitmeyecekler
+egitim/hiz_testi.py
+egitim/uret.py
+/models.json
+uygulama/test/
+uygulama/README.md
+.kotlin/

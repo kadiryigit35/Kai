@@ -1,0 +1,6 @@
+torch
+numpy
+tokenizers<1
+datasets
+ddgs
+trafilatura
